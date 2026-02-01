@@ -1,0 +1,12 @@
+.env
+.env.local
+.env.*.local
+.venv/
+models/
+output/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.DS_Store
+*.wav
